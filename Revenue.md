@@ -11,6 +11,7 @@
 ▒ Brand Consulting 
 ▒ Marketing for Artists and Creators 
 ▒ Software Development
+▒ VR Experiences
 ▒ Experimental Research Projects
 
 **Current:**
