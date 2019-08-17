@@ -1,14 +1,14 @@
 ## Revenue
 
-▒ Interactive Installations
 ▒ Projection Mapping
 ▒ Photogrammetry
+▒ Livestream Production
 ▒ Interactive VJing
 ▒ Video Production & Editing 
 ▒ Video Art Installations
-▒ Livestream Production
 ▒ Advanced Stock Video/Photo Creation 
 ▒ Brand Consulting 
+
 ▒ Marketing for Artists and Creators 
 ▒ Software Development
 ▒ VR Experiences
